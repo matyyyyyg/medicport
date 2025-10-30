@@ -1,0 +1,483 @@
+{
+  "test_info": {
+    "start_time": "2025-10-30T12:51:28.286876",
+    "end_time": "2025-10-30T12:51:38.193479",
+    "duration_seconds": 9.906603,
+    "total_boxes": 50,
+    "successful": 50,
+    "failed": 0
+  },
+  "endpoint_statistics": {
+    "/stockin/suggest": {
+      "calls": 50,
+      "total_time_ms": 746.83,
+      "avg_time_ms": 14.94,
+      "min_time_ms": 5.59,
+      "max_time_ms": 19.51,
+      "all_times_ms": [
+        5.59,
+        10.45,
+        14.26,
+        11.48,
+        14.91,
+        17.44,
+        17.9,
+        13.54,
+        17.49,
+        18.72,
+        18.28,
+        14.43,
+        16.49,
+        15.87,
+        17.66,
+        17.32,
+        14.61,
+        16.87,
+        12.72,
+        14.33,
+        19.51,
+        12.92,
+        12.64,
+        16.9,
+        17.58,
+        13.42,
+        12.74,
+        14.48,
+        12.25,
+        16.2,
+        15.63,
+        10.52,
+        17.26,
+        17.59,
+        13.72,
+        17.31,
+        9.96,
+        12.1,
+        14.81,
+        15.94,
+        17.4,
+        11.33,
+        18.23,
+        15.97,
+        15.08,
+        17.24,
+        10.03,
+        14.87,
+        15.58,
+        17.29
+      ]
+    },
+    "/task/complete": {
+      "calls": 50,
+      "total_time_ms": 1146.68,
+      "avg_time_ms": 22.93,
+      "min_time_ms": 8.67,
+      "max_time_ms": 35.5,
+      "all_times_ms": [
+        10.61,
+        8.67,
+        24.32,
+        20.51,
+        19.69,
+        20.53,
+        11.98,
+        21.44,
+        20.83,
+        21.51,
+        23.2,
+        12.0,
+        22.55,
+        22.46,
+        21.68,
+        22.57,
+        22.08,
+        23.24,
+        23.42,
+        23.44,
+        25.17,
+        23.65,
+        24.48,
+        25.58,
+        20.72,
+        25.12,
+        17.29,
+        24.13,
+        15.78,
+        23.72,
+        26.03,
+        35.5,
+        25.42,
+        24.72,
+        24.67,
+        25.35,
+        22.86,
+        25.38,
+        25.99,
+        26.9,
+        27.33,
+        18.88,
+        27.61,
+        26.73,
+        25.84,
+        29.41,
+        25.09,
+        24.27,
+        27.4,
+        28.91
+      ]
+    }
+  },
+  "per_box_results": [
+    {
+      "index": 1,
+      "barcode": "3573994002635",
+      "suggest_time_ms": 5.589962005615234,
+      "complete_time_ms": 10.60795783996582,
+      "total_time_ms": 16.197919845581055
+    },
+    {
+      "index": 2,
+      "barcode": "5000167015461",
+      "suggest_time_ms": 10.448217391967773,
+      "complete_time_ms": 8.665084838867188,
+      "total_time_ms": 19.11330223083496
+    },
+    {
+      "index": 3,
+      "barcode": "8594737230219",
+      "suggest_time_ms": 14.256715774536133,
+      "complete_time_ms": 24.320125579833984,
+      "total_time_ms": 38.57684135437012
+    },
+    {
+      "index": 4,
+      "barcode": "08590335507470",
+      "suggest_time_ms": 11.480093002319336,
+      "complete_time_ms": 20.505189895629883,
+      "total_time_ms": 31.98528289794922
+    },
+    {
+      "index": 5,
+      "barcode": "8592387017426",
+      "suggest_time_ms": 14.911890029907227,
+      "complete_time_ms": 19.69122886657715,
+      "total_time_ms": 34.603118896484375
+    },
+    {
+      "index": 6,
+      "barcode": "8594052051407",
+      "suggest_time_ms": 17.437219619750977,
+      "complete_time_ms": 20.531177520751953,
+      "total_time_ms": 37.96839714050293
+    },
+    {
+      "index": 7,
+      "barcode": "5997321782447",
+      "suggest_time_ms": 17.903804779052734,
+      "complete_time_ms": 11.98267936706543,
+      "total_time_ms": 29.886484146118164
+    },
+    {
+      "index": 8,
+      "barcode": "08594052051414",
+      "suggest_time_ms": 13.53597640991211,
+      "complete_time_ms": 21.4383602142334,
+      "total_time_ms": 34.97433662414551
+    },
+    {
+      "index": 9,
+      "barcode": "8034125181223",
+      "suggest_time_ms": 17.489910125732422,
+      "complete_time_ms": 20.827054977416992,
+      "total_time_ms": 38.316965103149414
+    },
+    {
+      "index": 10,
+      "barcode": "05099151926210",
+      "suggest_time_ms": 18.716096878051758,
+      "complete_time_ms": 21.507978439331055,
+      "total_time_ms": 40.22407531738281
+    },
+    {
+      "index": 11,
+      "barcode": "05099151006615",
+      "suggest_time_ms": 18.275976181030273,
+      "complete_time_ms": 23.200035095214844,
+      "total_time_ms": 41.47601127624512
+    },
+    {
+      "index": 12,
+      "barcode": "05702589307802",
+      "suggest_time_ms": 14.429807662963867,
+      "complete_time_ms": 11.996984481811523,
+      "total_time_ms": 26.42679214477539
+    },
+    {
+      "index": 13,
+      "barcode": "08592387001470",
+      "suggest_time_ms": 16.48879051208496,
+      "complete_time_ms": 22.55105972290039,
+      "total_time_ms": 39.03985023498535
+    },
+    {
+      "index": 14,
+      "barcode": "3427731886678",
+      "suggest_time_ms": 15.872001647949219,
+      "complete_time_ms": 22.461891174316406,
+      "total_time_ms": 38.333892822265625
+    },
+    {
+      "index": 15,
+      "barcode": "5000158100794",
+      "suggest_time_ms": 17.66490936279297,
+      "complete_time_ms": 21.67987823486328,
+      "total_time_ms": 39.34478759765625
+    },
+    {
+      "index": 16,
+      "barcode": "8594739024892",
+      "suggest_time_ms": 17.32015609741211,
+      "complete_time_ms": 22.566795349121094,
+      "total_time_ms": 39.8869514465332
+    },
+    {
+      "index": 17,
+      "barcode": "8595116532818",
+      "suggest_time_ms": 14.613866806030273,
+      "complete_time_ms": 22.08399772644043,
+      "total_time_ms": 36.6978645324707
+    },
+    {
+      "index": 18,
+      "barcode": "5702191023794",
+      "suggest_time_ms": 16.872167587280273,
+      "complete_time_ms": 23.235797882080078,
+      "total_time_ms": 40.10796546936035
+    },
+    {
+      "index": 19,
+      "barcode": "3573994002635",
+      "suggest_time_ms": 12.71510124206543,
+      "complete_time_ms": 23.424148559570312,
+      "total_time_ms": 36.13924980163574
+    },
+    {
+      "index": 20,
+      "barcode": "08594739268395",
+      "suggest_time_ms": 14.327049255371094,
+      "complete_time_ms": 23.44036102294922,
+      "total_time_ms": 37.76741027832031
+    },
+    {
+      "index": 21,
+      "barcode": "08594052051407",
+      "suggest_time_ms": 19.50693130493164,
+      "complete_time_ms": 25.17390251159668,
+      "total_time_ms": 44.68083381652832
+    },
+    {
+      "index": 22,
+      "barcode": "3574660402100",
+      "suggest_time_ms": 12.922048568725586,
+      "complete_time_ms": 23.65398406982422,
+      "total_time_ms": 36.576032638549805
+    },
+    {
+      "index": 23,
+      "barcode": "4030031894336",
+      "suggest_time_ms": 12.640953063964844,
+      "complete_time_ms": 24.483203887939453,
+      "total_time_ms": 37.1241569519043
+    },
+    {
+      "index": 24,
+      "barcode": "8594060895055",
+      "suggest_time_ms": 16.897201538085938,
+      "complete_time_ms": 25.575876235961914,
+      "total_time_ms": 42.47307777404785
+    },
+    {
+      "index": 25,
+      "barcode": "08588000227358",
+      "suggest_time_ms": 17.575979232788086,
+      "complete_time_ms": 20.718097686767578,
+      "total_time_ms": 38.294076919555664
+    },
+    {
+      "index": 26,
+      "barcode": "08588000227358",
+      "suggest_time_ms": 13.415098190307617,
+      "complete_time_ms": 25.12192726135254,
+      "total_time_ms": 38.537025451660156
+    },
+    {
+      "index": 27,
+      "barcode": "08594739224247",
+      "suggest_time_ms": 12.73965835571289,
+      "complete_time_ms": 17.28510856628418,
+      "total_time_ms": 30.02476692199707
+    },
+    {
+      "index": 28,
+      "barcode": "08590335507241",
+      "suggest_time_ms": 14.475822448730469,
+      "complete_time_ms": 24.131059646606445,
+      "total_time_ms": 38.606882095336914
+    },
+    {
+      "index": 29,
+      "barcode": "08590335507241",
+      "suggest_time_ms": 12.250185012817383,
+      "complete_time_ms": 15.78211784362793,
+      "total_time_ms": 28.032302856445312
+    },
+    {
+      "index": 30,
+      "barcode": "4029799119843",
+      "suggest_time_ms": 16.202211380004883,
+      "complete_time_ms": 23.720979690551758,
+      "total_time_ms": 39.92319107055664
+    },
+    {
+      "index": 31,
+      "barcode": "08594739226791",
+      "suggest_time_ms": 15.629768371582031,
+      "complete_time_ms": 26.034116744995117,
+      "total_time_ms": 41.66388511657715
+    },
+    {
+      "index": 32,
+      "barcode": "4026466056951",
+      "suggest_time_ms": 10.518074035644531,
+      "complete_time_ms": 35.50291061401367,
+      "total_time_ms": 46.0209846496582
+    },
+    {
+      "index": 33,
+      "barcode": "08594056565634",
+      "suggest_time_ms": 17.256975173950195,
+      "complete_time_ms": 25.418996810913086,
+      "total_time_ms": 42.67597198486328
+    },
+    {
+      "index": 34,
+      "barcode": "03573994002635",
+      "suggest_time_ms": 17.593860626220703,
+      "complete_time_ms": 24.72066879272461,
+      "total_time_ms": 42.31452941894531
+    },
+    {
+      "index": 35,
+      "barcode": "8594739268395",
+      "suggest_time_ms": 13.717889785766602,
+      "complete_time_ms": 24.670839309692383,
+      "total_time_ms": 38.388729095458984
+    },
+    {
+      "index": 36,
+      "barcode": "3574660403091",
+      "suggest_time_ms": 17.312049865722656,
+      "complete_time_ms": 25.350093841552734,
+      "total_time_ms": 42.66214370727539
+    },
+    {
+      "index": 37,
+      "barcode": "08594059861672",
+      "suggest_time_ms": 9.959936141967773,
+      "complete_time_ms": 22.8579044342041,
+      "total_time_ms": 32.817840576171875
+    },
+    {
+      "index": 38,
+      "barcode": "08594059861672",
+      "suggest_time_ms": 12.095928192138672,
+      "complete_time_ms": 25.383949279785156,
+      "total_time_ms": 37.47987747192383
+    },
+    {
+      "index": 39,
+      "barcode": "8595116532818",
+      "suggest_time_ms": 14.806985855102539,
+      "complete_time_ms": 25.988101959228516,
+      "total_time_ms": 40.795087814331055
+    },
+    {
+      "index": 40,
+      "barcode": "08594158894366",
+      "suggest_time_ms": 15.943050384521484,
+      "complete_time_ms": 26.899099349975586,
+      "total_time_ms": 42.84214973449707
+    },
+    {
+      "index": 41,
+      "barcode": "08592387018300",
+      "suggest_time_ms": 17.403841018676758,
+      "complete_time_ms": 27.332782745361328,
+      "total_time_ms": 44.736623764038086
+    },
+    {
+      "index": 42,
+      "barcode": "8595618501077",
+      "suggest_time_ms": 11.327028274536133,
+      "complete_time_ms": 18.88108253479004,
+      "total_time_ms": 30.208110809326172
+    },
+    {
+      "index": 43,
+      "barcode": "8594739226791",
+      "suggest_time_ms": 18.229007720947266,
+      "complete_time_ms": 27.61101722717285,
+      "total_time_ms": 45.84002494812012
+    },
+    {
+      "index": 44,
+      "barcode": "08594002390822",
+      "suggest_time_ms": 15.971183776855469,
+      "complete_time_ms": 26.73172950744629,
+      "total_time_ms": 42.70291328430176
+    },
+    {
+      "index": 45,
+      "barcode": "08594739224247",
+      "suggest_time_ms": 15.08021354675293,
+      "complete_time_ms": 25.844097137451172,
+      "total_time_ms": 40.9243106842041
+    },
+    {
+      "index": 46,
+      "barcode": "0088159507175",
+      "suggest_time_ms": 17.238140106201172,
+      "complete_time_ms": 29.413938522338867,
+      "total_time_ms": 46.65207862854004
+    },
+    {
+      "index": 47,
+      "barcode": "5099151006684",
+      "suggest_time_ms": 10.029077529907227,
+      "complete_time_ms": 25.09307861328125,
+      "total_time_ms": 35.12215614318848
+    },
+    {
+      "index": 48,
+      "barcode": "05900411004909",
+      "suggest_time_ms": 14.870882034301758,
+      "complete_time_ms": 24.26910400390625,
+      "total_time_ms": 39.13998603820801
+    },
+    {
+      "index": 49,
+      "barcode": "05099151006615",
+      "suggest_time_ms": 15.579938888549805,
+      "complete_time_ms": 27.395963668823242,
+      "total_time_ms": 42.97590255737305
+    },
+    {
+      "index": 50,
+      "barcode": "8595058907095",
+      "suggest_time_ms": 17.28677749633789,
+      "complete_time_ms": 28.914928436279297,
+      "total_time_ms": 46.20170593261719
+    }
+  ],
+  "failed_boxes": []
+}

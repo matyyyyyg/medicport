@@ -1,0 +1,22 @@
+{
+  "R1": {
+    "position": {
+      "x": 1263.0,
+      "y": 875.0,
+      "z": -40.0
+    },
+    "status": "IDLE",
+    "battery": 100,
+    "current_task_id": null
+  },
+  "R2": {
+    "position": {
+      "x": 1266.0,
+      "y": 512.0,
+      "z": -40.0
+    },
+    "status": "IDLE",
+    "battery": 100,
+    "current_task_id": null
+  }
+}
